@@ -48,7 +48,10 @@ I have a strong interest in software testing, data analytics, and technology-dri
 
 # Future Goals
 
-I plan to explore more complex projects, incorporate React into web designs, and dive deeper into backend frameworks.
+-Developing practical Data Analytics projects.
+-Improving SQL and Python skills.
+-Learning Playwright with TypeScript for test automation.
+-Exploring data visualization and business intelligence.
 
 # Contact
 
