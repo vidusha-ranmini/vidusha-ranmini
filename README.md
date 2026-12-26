@@ -1,6 +1,8 @@
 # About Me 
 
-Hello!👋 I’m Vidusha Ranmini.I am an undergraduate from the University of Colombo school of computing with a passion for software development and web design. I have experience in programming languages like Java, C, HTML, and CSS, and I'm constantly working on new projects to build my skills further. This repository showcases some of my projects.
+I'm a BSc Information Systems graduate from the University of Colombo School of Computing (UCSC) with one year of professional internship experience in Software Quality Assurance.
+
+I have a strong interest in software testing, data analytics, and technology-driven problem-solving. I'm continuously developing my technical skills and working on practical projects to strengthen my knowledge and build my career in the IT industry.
 
 ## Tech Stack
 
